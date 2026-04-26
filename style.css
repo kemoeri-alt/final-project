@@ -1,0 +1,111 @@
+/* إعدادات عامة */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { 
+    font-family: 'Segoe UI', Tahoma, sans-serif; 
+    background-color: #f4f7f9; 
+    color: #333; 
+    line-height: 1.6; 
+    direction: rtl; 
+}
+
+/* تكبير الهيدر */
+header { 
+    background: #1a237e; 
+    color: white; 
+    text-align: center; 
+    padding: 60px 20px; /* زيادة المساحة الداخلية */
+}
+header h1 { font-size: 3rem; margin-bottom: 10px; } /* تكبير العنوان الرئيسي */
+header p { font-size: 1.4rem; opacity: 0.9; }
+
+/* تكبير حاوية الكورسات */
+.container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr)); /* تكبير الحد الأدنى لعرض الكرت */
+    gap: 40px; /* زيادة المسافات بين الكروت */
+    max-width: 1400px; /* زيادة العرض الأقصى للصفحة */
+    margin: 60px auto;
+    padding: 0 30px;
+}
+
+/* تكبير الكرت */
+.card {
+    background: white;
+    border-radius: 20px; /* زوايا أكثر انحناءً */
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.15); /* ظل أقوى وأكبر */
+    transition: transform 0.3s ease;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+}
+
+.card:hover { transform: translateY(-15px); } /* حركة صعود أقوى عند الحوم */
+
+/* تكبير الصور */
+.card img { 
+    width: 100%; 
+    height: 250px; /* زيادة ارتفاع الصورة */
+    object-fit: cover; 
+}
+
+.card-body { padding: 30px; } /* زيادة المساحة داخل الكرت */
+
+.card-body h3 { 
+    color: #1a237e; 
+    font-size: 1.8rem; /* تكبير اسم الكورس */
+    margin-bottom: 15px; 
+}
+
+.course-desc {
+    font-size: 1.1rem; /* تكبير وصف الكورس */
+    color: #555;
+    margin-bottom: 25px;
+    height: auto; /* ترك المساحة للوصف ليظهر بوضوح */
+}
+
+/* تكبير الأزرار */
+.link-btn {
+    display: inline-block;
+    background: #e91e63;
+    color: white;
+    padding: 15px 40px; /* زر أكبر وأعرض */
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: bold;
+    font-size: 1.2rem;
+    transition: background 0.3s;
+}
+
+.link-btn:hover { background: #c2185b; }
+
+/* إعدادات صفحة التفاصيل (لتبقى متناسقة مع التكبير) */
+.details-wrapper { 
+    max-width: 1000px; 
+    margin: 50px auto; 
+    background: white; 
+    padding: 40px; 
+    border-radius: 20px; 
+}
+.back-home-btn { 
+    display: block; 
+    width: 100%; 
+    background: #1a237e; 
+    color: white; 
+    padding: 18px; 
+    text-decoration: none; 
+    border-radius: 10px; 
+    text-align: center; 
+    font-size: 1.3rem;
+    font-weight: bold;
+    margin-top: 30px;
+}
+
+footer { 
+    background: #1a237e; 
+    color: white; 
+    text-align: center; 
+    padding: 30px; 
+    font-size: 1.1rem;
+    margin-top: 60px; 
+}
